@@ -16,9 +16,20 @@
   "400-coffees": [
     "400-coffees-verse-1.mp3",
     "400-coffees-chorus-1.mp3",
-    "400-coffees-verse-2.mp3"
+    "400-coffees-verse-2.mp3",
+    "400-coffees-chorus-2.mp3",
+    "400-coffees-vocoder.mp3"
   ],
-  "detonate": ["detonate-chorus-lead.mp3", "detonate-verse-lead.mp3", "detonate-pre-lead-1.mp3", "detonate-pre-lead-2.mp3"],
+  "detonate": [
+    "detonate-chorus-lead.mp3",
+    "detonate-verse-lead.mp3",
+    "detonate-pre-lead-1.mp3",
+    "detonate-pre-lead-2.mp3"
+  ],
   "petsmart": ["petsmart.mp3"],
-  "anthems": ["anthems-chorus-vocal.mp3", "anthems-verse-vocal.mp3", "anthems-second-verse.mp3"]
+  "anthems": [
+    "anthems-chorus-vocal.mp3",
+    "anthems-verse-vocal.mp3",
+    "anthems-second-verse.mp3"
+  ]
 }
